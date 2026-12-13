@@ -1,0 +1,16 @@
+[project]
+name="harmonic-crate"
+version="0.1.0"
+description="Analyze a local music crate and plan a harmonically compatible set."
+requires-python=">=3.12,<3.14"
+license="MIT"
+dependencies=["librosa>=0.11,<1","soundfile>=0.13,<1","numpy>=1.26,<3","scipy>=1.13,<2"]
+[project.scripts]
+harmonic-crate="harmonic_crate.cli:main"
+[build-system]
+requires=["hatchling"]
+build-backend="hatchling.build"
+[dependency-groups]
+dev=["pytest>=8,<10","ruff>=0.11,<1"]
+[tool.ruff.lint]
+select=["E4","E7","E9","F","I"]
